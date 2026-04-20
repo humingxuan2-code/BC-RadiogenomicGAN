@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Medical/image data
+*.npy
+*.npz
+*.nii
+*.nii.gz
+*.dcm
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Large data directories
+Image Data LUO/
+generated_rmi_data/
+mri_data/percentile/
+mri_data/percentile_origin/
+main_code/CNN/mri_data/
+main_code/CNN/mri_data_real_generate/
+main_code/CNN/result/
+main_code/CNN/result2/
+
+# Notebook/cache
+.ipynb_checkpoints/
