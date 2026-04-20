@@ -22,7 +22,7 @@ The project was developed as part of a graduation thesis and was later extended 
 
 ### Ablation Study Across 5 Key Mutations
 
-![Ablation Study](assets/Comparison of Experimental Results for the Ablation of Five Core Genes.png)
+![Ablation Study](assets/ablation_study_5_genes.png)
 
 ### Real MRI Example
 
