@@ -34,7 +34,7 @@ The project was developed as part of a graduation thesis and was later extended 
 
 ### TP53 ROC Curve
 
-![TP53 ROC](assets/Comparison of ROC Curves for TP53 Mutation Prediction.png)
+![TP53 ROC](assets/tp53_roc_curve.png)
 
 ## Project Structure
 
